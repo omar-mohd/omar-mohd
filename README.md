@@ -21,36 +21,31 @@ Software Engineering graduate from Universiti Tunku Abdul Rahman (UTAR), 2026. I
 
 **AI and machine learning**
 
-<img src="https://img.shields.io/badge/Python-1A1B27?style=for-the-badge&amp;logo=python&amp;logoColor=FFD43B" alt="Python">
-<img src="https://img.shields.io/badge/TensorFlow-1A1B27?style=for-the-badge&amp;logo=tensorflow&amp;logoColor=FF6F00" alt="TensorFlow">
+<img src="https://img.shields.io/badge/Python-1A1B27?style=for-the-badge&amp;logo=python&amp;logoColor=FFD43B" alt="Python"><img src="https://img.shields.io/badge/TensorFlow-1A1B27?style=for-the-badge&amp;logo=tensorflow&amp;logoColor=FF6F00" alt="TensorFlow">
 <img src="https://img.shields.io/badge/OpenCV-1A1B27?style=for-the-badge&amp;logo=opencv&amp;logoColor=7DCFFF" alt="OpenCV">
 <img src="https://img.shields.io/badge/Google_Colab-1A1B27?style=for-the-badge&amp;logo=googlecolab&amp;logoColor=F9AB00" alt="Google Colab">
 
 **Front end**
 
-<img src="https://img.shields.io/badge/HTML5-1A1B27?style=for-the-badge&amp;logo=html5&amp;logoColor=E34F26" alt="HTML5">
-<img src="https://img.shields.io/badge/CSS3-1A1B27?style=for-the-badge&amp;logo=css&amp;logoColor=B69CFF" alt="CSS3">
+<img src="https://img.shields.io/badge/HTML5-1A1B27?style=for-the-badge&amp;logo=html5&amp;logoColor=E34F26" alt="HTML5"><img src="https://img.shields.io/badge/CSS3-1A1B27?style=for-the-badge&amp;logo=css&amp;logoColor=B69CFF" alt="CSS3">
 <img src="https://img.shields.io/badge/JavaScript-1A1B27?style=for-the-badge&amp;logo=javascript&amp;logoColor=F7DF1E" alt="JavaScript">
 <img src="https://img.shields.io/badge/Flutter-1A1B27?style=for-the-badge&amp;logo=flutter&amp;logoColor=54C5F8" alt="Flutter">
 <img src="https://img.shields.io/badge/Dart-1A1B27?style=for-the-badge&amp;logo=dart&amp;logoColor=40C4FF" alt="Dart">
 
 **Back end**
 
-<img src="https://img.shields.io/badge/FastAPI-1A1B27?style=for-the-badge&amp;logo=fastapi&amp;logoColor=2DD4BF" alt="FastAPI">
-<img src="https://img.shields.io/badge/PHP-1A1B27?style=for-the-badge&amp;logo=php&amp;logoColor=A5B0E8" alt="PHP">
+<img src="https://img.shields.io/badge/FastAPI-1A1B27?style=for-the-badge&amp;logo=fastapi&amp;logoColor=2DD4BF" alt="FastAPI"><img src="https://img.shields.io/badge/PHP-1A1B27?style=for-the-badge&amp;logo=php&amp;logoColor=A5B0E8" alt="PHP">
 <img src="https://img.shields.io/badge/Laravel-1A1B27?style=for-the-badge&amp;logo=laravel&amp;logoColor=FF2D20" alt="Laravel">
 <img src="https://img.shields.io/badge/REST_APIs-1A1B27?style=for-the-badge&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzlFQ0U2QSI%2BPHBhdGggZD0iTTggNUwyIDEybDYgN00xNiA1bDYgNy02IDciIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzlFQ0U2QSIgc3Ryb2tlLXdpZHRoPSIyLjYiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjwvc3ZnPg%3D%3D" alt="REST APIs">
 
 **Databases and auth**
 
-<img src="https://img.shields.io/badge/MySQL-1A1B27?style=for-the-badge&amp;logo=mysql&amp;logoColor=9FD3FF" alt="MySQL">
-<img src="https://img.shields.io/badge/SQLite-1A1B27?style=for-the-badge&amp;logo=sqlite&amp;logoColor=7DCFFF" alt="SQLite">
+<img src="https://img.shields.io/badge/MySQL-1A1B27?style=for-the-badge&amp;logo=mysql&amp;logoColor=9FD3FF" alt="MySQL"><img src="https://img.shields.io/badge/SQLite-1A1B27?style=for-the-badge&amp;logo=sqlite&amp;logoColor=7DCFFF" alt="SQLite">
 <img src="https://img.shields.io/badge/Firebase-1A1B27?style=for-the-badge&amp;logo=firebase&amp;logoColor=FFCA28" alt="Firebase">
 
 **Cloud and tools**
 
-<img src="https://img.shields.io/badge/AWS_S3-1A1B27?style=for-the-badge&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI0ZGOTkwMCI%2BPHBhdGggZD0iTTMgNWgxOGwtMi41IDE1aC0xM3pNNCAxMWgxNiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjRkY5OTAwIiBzdHJva2Utd2lkdGg9IjIuNiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8%2BPC9zdmc%2B" alt="AWS S3">
-<img src="https://img.shields.io/badge/Docker-1A1B27?style=for-the-badge&amp;logo=docker&amp;logoColor=2496ED" alt="Docker">
+<img src="https://img.shields.io/badge/AWS_S3-1A1B27?style=for-the-badge&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI0ZGOTkwMCI%2BPHBhdGggZD0iTTMgNWgxOGwtMi41IDE1aC0xM3pNNCAxMWgxNiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjRkY5OTAwIiBzdHJva2Utd2lkdGg9IjIuNiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8%2BPC9zdmc%2B" alt="AWS S3"><img src="https://img.shields.io/badge/Docker-1A1B27?style=for-the-badge&amp;logo=docker&amp;logoColor=2496ED" alt="Docker">
 <img src="https://img.shields.io/badge/CI%2FCD-1A1B27?style=for-the-badge&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI0JCOUFGNyI%2BPHBhdGggZD0iTTEyIDEyQzEwIDkgOC41MDAgNy41MDAgNi41MDAgNy41MDBhNC41MDAgNC41MDAgMCAwMDAgOUM4LjUwMCAxNi41MDAgMTAgMTUgMTIgMTJzMy41MDAtNC41MDAgNS41MDAtNC41MDBhNC41MDAgNC41MDAgMCAwMTAgOUMxNS41MDAgMTYuNTAwIDE0IDE1IDEyIDEyeiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjQkI5QUY3IiBzdHJva2Utd2lkdGg9IjIuNiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8%2BPC9zdmc%2B" alt="CI/CD">
 <img src="https://img.shields.io/badge/Git-1A1B27?style=for-the-badge&amp;logo=git&amp;logoColor=F05032" alt="Git">
 <img src="https://img.shields.io/badge/GitHub-1A1B27?style=for-the-badge&amp;logo=github&amp;logoColor=FFFFFF" alt="GitHub">
